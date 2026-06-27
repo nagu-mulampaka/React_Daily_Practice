@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./CounterApp.css";
+// import "./CounterApp.css";
 
 const initialValue = 0;
 
