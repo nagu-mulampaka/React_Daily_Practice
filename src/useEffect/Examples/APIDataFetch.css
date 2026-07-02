@@ -1,0 +1,125 @@
+/* General Page Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7fc;
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.container h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.container hr {
+  border: none;
+  height: 2px;
+  background: #2563eb;
+  margin-bottom: 25px;
+}
+
+/* User List */
+.user-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* User Card */
+.user-card {
+  background: #ffffff;
+  /* border-left: 5px solid #2563eb; */
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* User Details */
+.user-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.user-username {
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.user-email {
+  color: #6b7280;
+  word-break: break-word;
+}
+
+.address {
+  margin-top: 5px;
+  padding-bottom: 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.user-details {
+  font-size: 14px;
+  color: gray;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  font-size: 28px;
+  color: #2563eb;
+  margin-top: 120px;
+  font-weight: bold;
+}
+
+/* Error */
+.error {
+  text-align: center;
+  color: #dc2626;
+  font-size: 22px;
+  margin-top: 120px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .container h1 {
+    font-size: 1.5rem;
+  }
+
+  .user-card {
+    padding: 15px;
+  }
+}

@@ -9,11 +9,17 @@ import PropsExample1 from "./Props/PropsExample1";
 import ToDoList from "./useState/Examples/ToDoList";
 import UseEffectClass1 from "./useEffect/UseEffectClass1";
 import UserComponent, { UserComponent2 } from "./Components/ComponentsClass";
+import UseEffectClass2 from "./useEffect/UseEffectClass2";
+import UseEffectExample1 from "./useEffect/Examples/UseEffectExample1";
+import APIDataFetch from "./useEffect/Examples/APIDataFetch";
+// import ParentComponent from "./useContext/UseContextClass";
+import SubChildComponent from "./useContext/SubChildComponent";
+import ParentComponent from "./useContext/ParentComponent";
 
 const App = () => {
   return (
     <div>
-      <ToDoList />
+      <ParentComponent />
     </div>
   );
 };

@@ -1,7 +1,7 @@
 import React from "react";
 //import "./PropsExample1.css";
 import data from "./data";
-console.log(data);
+// console.log(data);
 
 const PropsExample1 = () => {
   return (
