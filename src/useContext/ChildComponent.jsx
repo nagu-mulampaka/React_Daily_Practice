@@ -1,11 +1,11 @@
 import React from "react";
 import SubChildComponent from "./SubChildComponent";
 
-const ChildComponent = (props) => {
+const ChildComponent = () => {
   return (
-    <div>
-      <h2>ChildComponent</h2>
-      <SubChildComponent userDetails={props.userDetails} />
+    <div className="child-container">
+      <h2>This is the Child Component</h2>
+      <SubChildComponent />
     </div>
   );
 };

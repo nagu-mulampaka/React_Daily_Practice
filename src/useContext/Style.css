@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f9;
+  font-family: "Poppins", sans-serif;
+}
+
+.parent-container {
+  width: 700px;
+  padding: 25px;
+  border: 2px solid #2563eb;
+  border-radius: 12px;
+  background-color: #dbeafe;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.parent-container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+  font-size: 25px;
+}
+
+.child-container {
+  margin-top: 20px;
+  padding: 20px;
+  border: 2px solid #16a34a;
+  border-radius: 10px;
+  background-color: #dcfce7;
+}
+
+.child-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #166534;
+  font-size: 20px;
+}
+
+.subchild-container {
+  padding: 20px;
+  border: 2px solid #f59e0b;
+  border-radius: 10px;
+  background-color: #fef3c7;
+}
+
+.subchild-container h3 {
+  text-align: center;
+  color: #92400e;
+  margin-bottom: 15px;
+  font-size: 17px;
+}
+
+.subchild-container hr {
+  margin-bottom: 20px;
+}
+
+.subchild-container ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.subchild-container li {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  /* border-left: 5px solid #2ec4c7; */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.subchild-container li {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.subchild-container li:hover {
+  transform: scale(1.03);
+  background-color: #f5ffff;
+  box-shadow: 0 10px 25px rgba(46, 196, 199, 0.3);
+}
+
+/* .subchild-container li {
+  transition: all 0.35s ease;
+}
+
+.subchild-container li:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(46, 196, 199, 0.35);
+  border-left: 5px solid #0f8b8d;
+  background: linear-gradient(135deg, #ffffff, #f2ffff);
+} */
+
+.subchild-container ul li .user-name {
+  font-weight: bold;
+  color: blue;
+  font-size: 13px;
+}
+
+.subchild-container ul li .user-details {
+  color: gray;
+  font-size: 12px;
+}

@@ -1,20 +1,12 @@
 import React from "react";
-import { useState } from "react";
 import ChildComponent from "./ChildComponent";
+import "./Style.css";
 
 const ParentComponent = () => {
-  const userObject = {
-    name: "Mulampaka Nagu",
-    email: "nagumulampaka@gmail.com",
-    city: "Visakhapatnam",
-    course: "Java Full Stack Development",
-  };
-
-  const [userDetails, setUserDetails] = useState(userObject);
   return (
-    <div>
-      <h1>ParentComponent</h1>
-      <ChildComponent userDetails={userDetails} />
+    <div className="parent-container">
+      <h1>This is the Parent Component</h1>
+      <ChildComponent />
     </div>
   );
 };
