@@ -1,0 +1,86 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(238, 214, 183);
+}
+
+.main-container {
+  border: 2px solid rgb(12, 92, 92);
+  background-color: rgb(171, 244, 244);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  min-width: 700px;
+}
+
+.container {
+  background-color: white;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.heading {
+  font-size: 30px;
+  text-align: center;
+}
+
+.heading hr {
+  border: none;
+  height: 2px;
+  background-color: #0ca2e1;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+.button-container {
+  padding: 10px;
+  padding-bottom: 15px;
+}
+.edit-button-container {
+  padding-top: 8px;
+}
+
+.delete-button {
+  width: 100%;
+  height: 30px;
+  background-color: rgb(76, 116, 235);
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 15px;
+}
+
+.edit-button {
+  width: 100%;
+  height: 30px;
+  background-color: rgb(76, 116, 235);
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 15px;
+}
+
+.user-name {
+  font-size: 20px;
+  color: blue;
+}
+
+.user-details {
+  font-size: 18px;
+}
+.main-container h3 {
+  font-size: 28px;
+}

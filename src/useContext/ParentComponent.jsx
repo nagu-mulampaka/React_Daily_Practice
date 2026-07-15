@@ -1,6 +1,6 @@
 import React from "react";
 import ChildComponent from "./ChildComponent";
-import "./Style.css";
+// import "./Style.css";
 
 const ParentComponent = () => {
   return (
